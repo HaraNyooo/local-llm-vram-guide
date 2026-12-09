@@ -92,9 +92,9 @@ For Example: Gemma 4 26B-A4B IT has 30 Layers, then use `MoE CPU Layers to 15`
 
 #### 3. After Successfully loaded, Check your VRAM Usage:
    
-   a) If your vram still had a headroom for about 2gb unused -> Decrease the MoE CPU Layers by 1 or 2 (Decrease the `MoE CPU Layers` until you make the vram only have ~500mb free.)
+   a) If your vram still had a headroom for about 2gb unused -> Decrease the `MoE CPU Layers` by 1 or 2 (Decrease the `MoE CPU Layers` until you make the vram only have ~500mb free.)
    
-   b) If your vram fully used by your backend/model -> Increase the MoE CPU Layers by 2 (Increase the `MoE CPU Layers` until you make the vram have atleast ~500mb free.)
+   b) If your vram fully used by your backend/model -> Increase the `MoE CPU Layers` by 2 (Increase the `MoE CPU Layers` until you make the vram have atleast ~500mb free.)
 
 - ***Generally it is fine to use all the vram but only if the entire model fits onto GPU and already have ~500mb VRAM Headroom out of the box, You don't have to do all of these "MoE CPU Layers" stuff.***
 
