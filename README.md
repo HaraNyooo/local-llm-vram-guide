@@ -64,10 +64,16 @@ A Mixture of Experts (MoE) LLM is a language model architecture that splits part
 - Qwen 4: 35B-A3B
 - Inkling 2 Mini
 
-#### 2. About "A" in MoE
+#### 2. About "A" in MoE models name
 `A` stands for "Active"
 
 *For example: 26B A4B = 4 billion parameters are activated/used per token during inference, even though the full model holds roughly 26 billion total parameters.*
+
+#### 3. About "E" in MoE models name
+`E` stands for "Effective
+
+*Explanation: Effective parameters (E models like E2B and E4B) measure the core compute footprint of smaller on-device models when extra embedding weights are kept out of active compute/VRAM, whereas active parameters (A models like 26B A4B) measure how many parameters out of a large Mixture-of-Experts (MoE) pool actually run per token during inference.*
+*Qwen used the similar thing in Qwen 3.8 Flash and Qwen 4 MoE, it's called 'n-gram' but to put simply it is similar to Gemma's PLE (per layer embeddings) / effective parameters.*
 
 ---
 
