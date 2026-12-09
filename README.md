@@ -78,7 +78,7 @@ A Mixture of Experts (MoE) LLM is a language model architecture that splits part
 ---
 
 ### How to optimize MoE models
-###### (! This Requires Trials and Error ! - Due to Every People have different amount of memory !)
+###### (! This Requires Trials and Error ! - Due to Not every user having same specs/memory capacity !)
 Apply this optimization only when your MoE models exceed the vram you have and have no option but offload to system memory, You can adjust the number of layers for which to force MoE weights onto CPU.
 #### 1. Keep GPU Layers at 99.
 #### 2. Add some layers onto CPU:
