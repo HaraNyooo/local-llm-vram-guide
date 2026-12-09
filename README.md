@@ -70,7 +70,7 @@ A Mixture of Experts (MoE) LLM is a language model architecture that splits part
 *For example: 26B A4B = 4 billion parameters are activated/used per token during inference, even though the full model holds roughly 26 billion total parameters.*
 
 #### 3. About "E" in MoE models name
-`E` stands for "Effective
+`E` stands for "Effective"
 
 *Explanation: Effective parameters (E models like E2B and E4B) measure the core compute footprint of smaller on-device models when extra embedding weights are kept out of active compute/VRAM, whereas active parameters (A models like 26B A4B) measure how many parameters out of a large Mixture-of-Experts (MoE) pool actually run per token during inference.*
 *Qwen used the similar thing in Qwen 3.8 Flash and Qwen 4 MoE, it's called 'n-gram' but to put simply it is similar to Gemma's PLE (per layer embeddings) / effective parameters.*
@@ -82,7 +82,7 @@ A Mixture of Experts (MoE) LLM is a language model architecture that splits part
 Apply this optimization only when your MoE models exceed the vram you have and have no option but offload to system memory, You can adjust the number of layers for which to force MoE weights onto CPU.
 #### 1. Keep GPU Layers at 99.
 #### 2. Add some layers onto CPU:
-- In **Llama.cpp**, run llama-server and include these flags: `-ngl = 99` and `-n-cpu-moe = 0`
+- In **Llama.cpp**, run llama-server and include these flags: `-ngl 99` and `--n-cpu-moe 0`
 - In **LM Studio**, Under the Advanced Settings; Find a slider of `Number of layers for which to force MoE weights onto CPU: 0` It's the setting to adjust how many layers onto CPU.
 - In **Koboldcpp**, Under the Category of `Context -> MoE CPU = 0`
 
