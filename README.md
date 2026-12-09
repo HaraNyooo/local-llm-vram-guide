@@ -1,6 +1,6 @@
 <h5 align="center"><i>(December 8, 2026)</i></h5>
 <h3 align="center">Local LLM - VRAM & Offload Guide Chart</h3> 
-<h5 align="center"><i>- HaraNyooo -</i></h5>
+<h5 align="center"><i>- This is half-baked, YMMV :D -</i></h5>
 
 ---
 
